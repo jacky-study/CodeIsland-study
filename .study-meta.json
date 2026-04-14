@@ -13,9 +13,43 @@
     "branch": "main",
     "commitSha": "356f9b69b793db35b931747f86a5429e40a8701c"
   },
-  "topics": [],
+  "topics": [
+    {
+      "id": "terminal-activation",
+      "name": "终端激活与跳转机制",
+      "category": "architecture",
+      "tags": ["terminal", "activation", "applescript", "accessibility", "macos-api"],
+      "state": "active",
+      "progress": {
+        "questionCount": 1,
+        "noteCount": 1,
+        "guideCount": 1,
+        "skillTemplateCount": 1,
+        "runnableSkillCount": 0,
+        "lastActivityAt": "2026-04-15T11:00:00+08:00"
+      },
+      "questions": [
+        {
+          "id": "q-001",
+          "text": "点击会话后如何精准跳转到对应终端/IDE窗口（包括VS Code隐藏Terminal、Warp Tab切换等）",
+          "createdAt": "2026-04-15T10:00:00+08:00"
+        }
+      ],
+      "artifacts": [
+        {
+          "type": "note",
+          "path": "notes/terminal-activation-mechanism.md",
+          "createdAt": "2026-04-15T10:30:00+08:00"
+        }
+      ],
+      "skillPackaging": {
+        "hasSkillTemplate": true,
+        "hasRunnableSkill": false
+      }
+    }
+  ],
   "timestamps": {
     "createdAt": "2026-04-15T10:00:00+08:00",
-    "lastUpdated": "2026-04-15T10:00:00+08:00"
+    "lastUpdated": "2026-04-15T10:30:00+08:00"
   }
 }
