@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "2.0",
+  "managedBy": {
+    "skill": "repo-study",
+    "createdBySkill": true,
+    "createdAt": "2026-04-15T10:00:00+08:00"
+  },
+  "repo": {
+    "name": "CodeIsland",
+    "url": "https://github.com/wxtsky/CodeIsland.git",
+    "githubUrl": "https://github.com/wxtsky/CodeIsland",
+    "owner": "wxtsky",
+    "branch": "main",
+    "commitSha": "356f9b69b793db35b931747f86a5429e40a8701c"
+  },
+  "topics": [],
+  "timestamps": {
+    "createdAt": "2026-04-15T10:00:00+08:00",
+    "lastUpdated": "2026-04-15T10:00:00+08:00"
+  }
+}
